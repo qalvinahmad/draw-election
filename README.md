@@ -13,7 +13,7 @@ schools, neighbourhoods and clubs.
 | ![Ballot](assets/previews/preview-4.png) | ![Receipt code](assets/previews/preview-5.png) | ![Result](assets/previews/preview-6.png) |
 
 Screenshots show the web build with placeholder candidates and voters. The
-interface is in Indonesian.
+interface is in English, with a switch to Indonesian.
 
 ## Features
 
